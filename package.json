@@ -32,7 +32,7 @@
 		"typescript-svelte-plugin": "^0.3.56",
 		"ufo": "^1.6.4",
 		"unknownutil": "^3.18.1",
-		"vite": "^8.4.4"
+		"vite": "^8.4.5"
 	},
 	"imports": {
 		"#lib/*": "./src/lib/*"
